@@ -1,4 +1,3 @@
-
 <?php
 /**
  * MDRRMO Emergency Reporting API
