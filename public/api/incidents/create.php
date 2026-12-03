@@ -106,7 +106,7 @@ try {
     |--------------------------------------------------------------------------
     */
 
-    $databaseFile = __DIR__ . '/../../src/db_connection.php';
+    $databaseFile = __DIR__ . '/../../../src/db_connection.php';
 
     if (!file_exists($databaseFile)) {
         throw new RuntimeException(
