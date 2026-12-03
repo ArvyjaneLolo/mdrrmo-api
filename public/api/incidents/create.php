@@ -6,7 +6,14 @@
  *
  * Saves emergency reports to public.emergency_incidents.
  * Creates PostGIS geometry using WGS84 coordinates (EPSG:4326).
+ *
+ * Authorized frontend:
+ * https://mdrrmo-constituents-0hry.hatchable.site
  */
+
+// IMPORTANT:
+// Save this file as UTF-8 WITHOUT BOM.
+// There must be absolutely nothing before the opening <?php tag.
 
 /*
 |--------------------------------------------------------------------------
@@ -20,13 +27,9 @@ $allowedOrigins = [
 
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
 
-header('Content-Type: application/json; charset=utf-8');
-header('Vary: Origin');
-header('Access-Control-Allow-Methods: POST, OPTIONS');
-header('Access-Control-Allow-Headers: Content-Type, Authorization');
-header('Access-Control-Max-Age: 86400');
-
+// Reject unauthorized browser origins.
 if ($origin !== '' && !in_array($origin, $allowedOrigins, true)) {
+    header('Content-Type: application/json; charset=utf-8');
     http_response_code(403);
 
     echo json_encode([
@@ -37,9 +40,13 @@ if ($origin !== '' && !in_array($origin, $allowedOrigins, true)) {
     exit;
 }
 
-if ($origin !== '') {
-    header('Access-Control-Allow-Origin: ' . $origin);
-}
+// CORS headers for the authorized Hatchable website.
+header('Content-Type: application/json; charset=utf-8');
+header('Vary: Origin');
+header('Access-Control-Allow-Origin: https://mdrrmo-constituents-0hry.hatchable.site');
+header('Access-Control-Allow-Methods: POST, OPTIONS');
+header('Access-Control-Allow-Headers: Content-Type, Authorization');
+header('Access-Control-Max-Age: 86400');
 
 /*
 |--------------------------------------------------------------------------
