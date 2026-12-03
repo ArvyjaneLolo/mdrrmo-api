@@ -18,7 +18,7 @@ declare(strict_types=1);
 
 $allowedOrigins = [
     'https://mdrrmo-constituents-0hry.hatchable.site',
-    'https://mdrrmo-emergency-uyf0.hatchable.site'
+    'https://mdrrmo-emergency-0hry.hatchable.site'
 ];
 
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
