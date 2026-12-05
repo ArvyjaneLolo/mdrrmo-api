@@ -1,0 +1,13 @@
+{
+  "type": "FeatureCollection",
+  "name": "macrohon_fire_stations",
+  "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
+  "features": [
+    {"type": "Feature",
+     "properties": {"name": "Macrohon Fire Station (BFP) - PLACEHOLDER", "type": "fire_station", "operator": "Bureau of Fire Protection", "municipality": "Macrohon", "province": "Southern Leyte", "verified": false, "note": "Approximate location near Poblacion; verify with BFP / LGU"},
+     "geometry": {"type": "Point", "coordinates": [124.9590, 10.0740]}},
+    {"type": "Feature",
+     "properties": {"name": "Proposed Sub-station - PLACEHOLDER", "type": "fire_substation", "operator": "LGU Macrohon", "municipality": "Macrohon", "province": "Southern Leyte", "verified": false, "note": "Example record only"},
+     "geometry": {"type": "Point", "coordinates": [124.9900, 10.0900]}}
+  ]
+}

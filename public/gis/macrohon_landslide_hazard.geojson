@@ -1,0 +1,13 @@
+{
+  "type": "FeatureCollection",
+  "name": "macrohon_landslide_hazard",
+  "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
+  "features": [
+    {"type": "Feature",
+     "properties": {"hazard": "rain-induced landslide", "susceptibility": "High", "area_desc": "Steep upland slopes north of Poblacion - PLACEHOLDER", "source": "Replace with MGB geohazard map", "verified": false},
+     "geometry": {"type": "Polygon", "coordinates": [[[124.9600,10.0950],[124.9800,10.0950],[124.9800,10.1100],[124.9600,10.1100],[124.9600,10.0950]]]}},
+    {"type": "Feature",
+     "properties": {"hazard": "rain-induced landslide", "susceptibility": "Moderate", "area_desc": "Foothill zone - PLACEHOLDER", "source": "Replace with MGB geohazard map", "verified": false},
+     "geometry": {"type": "Polygon", "coordinates": [[[124.9600,10.0820],[124.9800,10.0820],[124.9800,10.0950],[124.9600,10.0950],[124.9600,10.0820]]]}}
+  ]
+}
